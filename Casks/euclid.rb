@@ -3,8 +3,8 @@
 #   brew install --cask stellalie/euclid/euclid
 # Each stable release bumps version and sha256 here (euclid-bar: scripts/bump-cask.sh).
 cask "euclid" do
-  version "1.6.0"
-  sha256 "a80ad2dfec887a484e67a05b956cc9cda80306f50a0cd8d5ce3d741f3b62ecbc"
+  version "1.7.0"
+  sha256 "f6094cdcdecfe6c0f583ffa4032274434ce9038da64b487fb0c7fb29c8c281ee"
 
   url "https://github.com/stellalie/euclid-bar-releases/releases/download/v#{version}/Euclid-#{version}.zip"
   name "Euclid"
