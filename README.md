@@ -18,6 +18,9 @@ Or **[download the latest version](https://github.com/stellalie/euclid-bar-relea
 1. Open the DMG and drag **Euclid** into **Applications**.
 2. Launch it and press **⌥Space**.
 
+Free for personal use, forever. Using it at work? A Business licence is US$59 per seat, once:
+[lgtm.ninja/euclid/#pricing](https://lgtm.ninja/euclid/#pricing).
+
 Builds are signed with a Developer ID and notarized by Apple. The app updates itself (menu bar ›
 *Check for Updates…*).
 
